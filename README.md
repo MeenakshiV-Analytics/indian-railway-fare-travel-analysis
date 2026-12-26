@@ -1,5 +1,3 @@
-# indian-railway-fare-travel-analysis
-Railway data analysis dashboard exploring train fares, travel distance, journey duration, and availability patterns using WPS Office Spreadsheets.
 # Indian Railway Fare, Travel & Availability Pattern Analysis | Excel Dashboard
 
 ## 📌 Project Overview
@@ -32,9 +30,10 @@ Created KPIs and visualizations to explore fare, ticket availability, travel dis
 To explore Indian railway travel and pricing patterns and present meaningful insights through an interactive spreadsheet dashboard.
 
 ## 🖼️ Dashboard Preview
+
 ![Indian Railway Dashboard](excel%20dashboard%20screenshot.jpeg)
 
-#### 📁 Project Files
+## 📁 Project Files
 
 - Original WPS Office spreadsheet dashboard (.xlsx)
 - Dashboard screenshot (.jpeg)
