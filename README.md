@@ -34,7 +34,8 @@ To explore Indian railway travel and pricing patterns and present meaningful ins
 ## 🖼️ Dashboard Preview
 ![Indian Railway Dashboard](excel%20dashboard%20screenshot.jpeg)
 
-## 📁 Project Files
+#### 📁 Project Files
 
-- Original WPS spreadsheet dashboard
-- Dashboard screenshot
+- Original WPS Office spreadsheet dashboard (.xlsx)
+- Dashboard screenshot (.jpeg)
+- Recorded project demonstration video (.mp4)
