@@ -30,7 +30,6 @@ Created KPIs and visualizations to explore fare, ticket availability, travel dis
 To explore Indian railway travel and pricing patterns and present meaningful insights through an interactive spreadsheet dashboard.
 
 ## 🖼️ Dashboard Preview
-
 ![Indian Railway Dashboard](excel%20dashboard%20screenshot.jpeg)
 
 ## 📁 Project Files
